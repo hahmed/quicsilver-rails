@@ -170,7 +170,3 @@ Open `https://app.fizzy.localhost:3443` in Chrome as in [Running Chrome against 
 bin/setup
 bundle exec rake test
 ```
-
-## Status
-
-Experimental.
