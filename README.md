@@ -1,7 +1,5 @@
 # quicsilver-rails
 
-Warning: early experiment.
-
 Rails integration for [Quicsilver](https://github.com/hahmed/quicsilver), a Ruby QUIC and HTTP/3 server.
 
 It serves an existing Rails app over HTTP/3 beside its usual HTTPS server, and can move Action Cable (and so Turbo Streams) onto WebTransport. Controllers, views, assets, cookies and sessions work unchanged.
