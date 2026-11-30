@@ -277,4 +277,4 @@ See the endpoint tests for executable examples:
 
 ## Demo app
 
-[`quicsilver-playground`](https://github.com/hahmed/quicsilver-playground) has working examples of these endpoints: channels, streams and datagrams. For a real app over HTTP/3, with Action Cable over WebTransport, see [Fizzy on the `http3-quicsilver` branch](https://github.com/hahmed/fizzy/tree/http3-quicsilver).
+For a real app over HTTP/3, with Action Cable over WebTransport, see [Fizzy on the `http3-quicsilver` branch](https://github.com/hahmed/fizzy/tree/http3-quicsilver). It doesn't use these endpoint classes.

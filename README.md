@@ -158,8 +158,6 @@ bin/dev --http3
 
 Open `https://app.fizzy.localhost:3443` in Chrome as in [Running Chrome against it locally](#running-chrome-against-it-locally), with `app.fizzy.localhost:3443` as the origin. Sign in as `david@example.com`, and open a board in two windows: a change in one appears in the other, over WebTransport.
 
-[`quicsilver-playground`](https://github.com/hahmed/quicsilver-playground) has smaller examples of the WebTransport endpoints: channels, streams and datagrams.
-
 ## More documentation
 
 - [`docs/action-cable.md`](docs/action-cable.md): Action Cable over WebTransport, verification and limits.
