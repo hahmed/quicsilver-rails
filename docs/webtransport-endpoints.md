@@ -277,4 +277,4 @@ See the endpoint tests for executable examples:
 
 ## Demo app
 
-See [`quicsilver-playground`](https://github.com/hahmed/quicsilver-playground) for a complete Rails app that serves normal pages/assets over HTTP/3 and includes a browser WebTransport echo demo.
+[`quicsilver-playground`](https://github.com/hahmed/quicsilver-playground) has working examples of these endpoints: channels, streams and datagrams. For a real app over HTTP/3, with Action Cable over WebTransport, see [Fizzy on the `http3-quicsilver` branch](https://github.com/hahmed/fizzy/tree/http3-quicsilver).

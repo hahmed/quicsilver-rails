@@ -145,9 +145,20 @@ end
 
 See [`docs/webtransport-endpoints.md`](docs/webtransport-endpoints.md) for endpoint classes, browser helpers, and examples for message streams, RPC, server streaming and datagrams.
 
-## Demo app
+## See it in a real app
 
-[`quicsilver-playground`](https://github.com/hahmed/quicsilver-playground) is a full local Rails demo: TCP HTTPS and UDP HTTP/3 on the same port, pages and assets over HTTP/3, `Alt-Svc` verification and a WebTransport echo.
+[Fizzy](https://github.com/basecamp/fizzy), 37signals' kanban app, runs over HTTP/3 on the [`http3-quicsilver`](https://github.com/hahmed/fizzy/tree/http3-quicsilver) branch: pages, assets, sign-in, and Turbo Streams over WebTransport. It's [one commit](https://github.com/hahmed/fizzy/commit/804bd7f37) of 8 files, with no changes to models, controllers or channels: the cable signs in with Fizzy's own cookie lookup.
+
+```bash
+git clone -b http3-quicsilver https://github.com/hahmed/fizzy.git && cd fizzy
+bin/setup
+mkcert -install
+bin/dev --http3
+```
+
+Open `https://app.fizzy.localhost:3443` in Chrome as in [Running Chrome against it locally](#running-chrome-against-it-locally), with `app.fizzy.localhost:3443` as the origin. Sign in as `david@example.com`, and open a board in two windows: a change in one appears in the other, over WebTransport.
+
+[`quicsilver-playground`](https://github.com/hahmed/quicsilver-playground) has smaller examples of the WebTransport endpoints: channels, streams and datagrams.
 
 ## More documentation
 
